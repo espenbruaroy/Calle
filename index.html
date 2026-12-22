@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#173b36">
+<meta name="description" content="Calle Cabo Prior – ferieguide og informasjon om leiligheten i Cabo Roig.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Calle Cabo Prior</title>
+<style>
+:root{--ink:#183b36;--deep:#102d29;--sea:#2e655b;--sand:#eee5d5;--cream:#faf8f3;--muted:#78847d;--line:#e7e4dc;--gold:#c6a66b}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:linear-gradient(145deg,var(--deep),#285b51);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 22px 24px;border-radius:0 0 28px 28px}
+.top{display:flex;justify-content:space-between;align-items:center}.brand{font-size:12px;letter-spacing:3px;font-weight:700;color:#d9c69f}.owner{border:1px solid #ffffff55;border-radius:30px;padding:8px 12px;color:#fff;background:#ffffff12;font-size:12px}
+h1{font-size:30px;line-height:1.08;margin:26px 0 8px;letter-spacing:-.8px}.sub{color:#d6e2dc;font-size:14px;line-height:1.5;max-width:290px}
+.hero{margin-top:20px;height:155px;border-radius:18px;background:linear-gradient(90deg,#143c36aa,#143c3610),url('https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80') center 48%/cover;display:flex;align-items:end;padding:16px;color:white;font-weight:600;letter-spacing:.2px}
+main{padding:22px 18px 110px;max-width:760px;margin:auto}.eyebrow{font-size:10px;letter-spacing:2px;color:var(--gold);font-weight:800;margin:6px 2px 12px}.section-title{font-size:21px;margin:0 2px 14px;letter-spacing:-.4px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tile{border:1px solid var(--line);background:#fff;border-radius:17px;padding:16px;text-decoration:none;color:var(--ink);min-height:116px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 3px 14px #173b3608}.ico{width:34px;height:34px;border-radius:11px;background:#edf2ed;display:grid;place-items:center;font-size:17px}.tile strong{font-size:14px}.tile small{font-size:11px;color:var(--muted);margin-top:4px}
+.panel{margin-top:24px;background:var(--sand);border-radius:18px;padding:18px}.panel h3{margin:0 0 6px;font-size:17px}.panel p{margin:0;color:#5d6b63;font-size:13px;line-height:1.5}.actions{display:flex;gap:9px;margin-top:14px;flex-wrap:wrap}.btn{border:0;background:var(--ink);color:#fff;padding:11px 14px;border-radius:30px;font-weight:600;font-size:12px;text-decoration:none}.btn.light{background:#fff;color:var(--ink);border:1px solid #d9d3c5}
+.page{display:none}.page.active{display:block}.back{border:0;background:none;color:var(--sea);font-weight:700;padding:0;margin:0 0 18px;font-size:13px}.page h2{font-size:26px;margin:0 0 8px}.intro{color:var(--muted);font-size:14px;line-height:1.55;margin:0 0 18px}.info{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px;margin:10px 0}.info b{display:block;font-size:14px;margin-bottom:5px}.info p{margin:0;color:#66736c;font-size:13px;line-height:1.5}.info a{color:var(--sea);font-weight:650;text-decoration:none}
+input,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:90px;resize:vertical}.save{margin-top:9px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fffefb;border-top:1px solid var(--line);padding:10px 18px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;z-index:5}
+nav button{border:0;background:none;color:#839087;font-size:10px;display:flex;flex-direction:column;gap:4px;align-items:center}nav button span{font-size:19px}nav button.selected{color:var(--sea);font-weight:800}
+footer{text-align:center;color:#9aa39d;font-size:10px;padding:22px}
+@media(min-width:600px){header{padding-left:max(24px,calc((100% - 720px)/2));padding-right:max(24px,calc((100% - 720px)/2))}.hero{height:210px}.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="brand">CABO ROIG · COSTA BLANCA</div><button class="owner" onclick="showPage('owner')">Eierområde</button></div>
+ <h1>Velkommen til<br>Calle Cabo Prior</h1>
+ <div class="sub">Din lille guide til leiligheten, nærområdet og gode dager på Costa Blanca.</div>
+ <div class="hero">SOL · HAV · FERIE</div>
+</header>
+<main>
+ <section id="home" class="page active">
+  <div class="eyebrow">DIN FERIEGUIDE</div><h2 class="section-title">Utforsk oppholdet</h2>
+  <div class="grid">
+   <a class="tile" href="#" onclick="showPage('apartment')"><span class="ico">⌂</span><span><strong>Leiligheten</strong><small>Praktisk informasjon</small></span></a>
+   <a class="tile" href="#" onclick="showPage('food')"><span class="ico">♨</span><span><strong>Mat og restauranter</strong><small>Spisesteder i området</small></span></a>
+   <a class="tile" href="#" onclick="showPage('transport')"><span class="ico">↗</span><span><strong>Transport</strong><small>Bil, taxi og buss</small></span></a>
+   <a class="tile" href="#" onclick="showPage('activities')"><span class="ico">☼</span><span><strong>Opplevelser</strong><small>Strender og aktiviteter</small></span></a>
+   <a class="tile" href="#" onclick="showPage('map')"><span class="ico">⌖</span><span><strong>Kart og nærområde</strong><small>Finn frem</small></span></a>
+   <a class="tile" href="#" onclick="showPage('departure')"><span class="ico">✓</span><span><strong>Avreise</strong><small>Sjekkliste før du drar</small></span></a>
+  </div>
+  <div class="panel"><h3>Godt å vite</h3><p>Appens grunninformasjon ligger på telefonen, slik at du kan bruke den også uten nett. Kart, eksterne nettsider og oppdaterte åpningstider krever internett.</p><div class="actions"><button class="btn" onclick="showPage('departure')">Åpne avreisesjekk</button><a class="btn light" href="https://www.google.com/maps/search/?api=1&query=Calle+Cabo+Prior+6+Orihuela+Costa+Spain" target="_blank">Åpne kart</a></div></div>
+ </section>
+ <section id="apartment" class="page"><button class="back" onclick="showPage('home')">← Til forsiden</button><h2>Leiligheten</h2><p class="intro">Praktisk informasjon for et enkelt og behagelig opphold.</p>
+  <div class="info"><b>Adresse</b><p>Calle Cabo Prior 6, Orihuela Costa, Spania</p></div>
+  <div class="info"><b>Om leiligheten</b><p>Ca. 75 m² · 3 soverom · 2 bad · solarium · garasje.</p></div>
+  <div class="info"><b>Vann og varmtvann</b><p>Kontroller instruksjonene fra eier før du stenger eller åpner anlegget. Ikke slå av utstyr du er usikker på.</p></div>
+  <div class="info"><b>Wi-Fi</b><p>Be eier om gjeldende nettverksnavn og passord. Ikke legg passord i en offentlig delt app.</p></div>
+ </section>
+ <section id="food" class="page"><button class="back" onclick="showPage('home')">← Til forsiden</button><h2>Mat og restauranter</h2><p class="intro">Finn spisesteder i Cabo Roig, La Zenia, Villamartín og Torrevieja.</p>
+  <div class="info"><b>Restauranter i nærheten</b><p>Åpne kartet for aktuelle restauranter, anmeldelser og åpningstider. Informasjonen krever internett.</p><a href="https://www.google.com/maps/search/restaurants+Cabo+Roig+Spain" target="_blank">Se restauranter på kart →</a></div>
+  <div class="info"><b>Tips</b><p>Sjekk åpningstider og bestill bord direkte hos restauranten, særlig i høysesongen.</p></div>
+ </section>
+ <section id="transport" class="page"><button class="back" onclick="showPage('home')">← Til forsiden</button><h2>Transport</h2><p class="intro">Nyttige snarveier for å komme deg rundt.</p>
+  <div class="info"><b>Leiebil</b><p><a href="https://www.google.com/maps/search/car+rental+Alicante+Airport" target="_blank">Leiebil ved Alicante flyplass →</a></p></div>
+  <div class="info"><b>Taxi</b><p><a href="https://www.google.com/maps/search/taxi+Cabo+Roig" target="_blank">Finn taxi i Cabo Roig →</a></p></div>
+  <div class="info"><b>Sykkel og scooter</b><p><a href="https://www.google.com/maps/search/bike+rental+Orihuela+Costa" target="_blank">Finn sykkelutleie →</a></p></div>
+ </section>
+ <section id="activities" class="page"><button class="back" onclick="showPage('home')">← Til forsiden</button><h2>Opplevelser</h2><p class="intro">Strender, utflukter og aktiviteter på Costa Blanca.</p>
+  <div class="info"><b>Strender</b><p><a href="https://www.google.com/maps/search/beaches+near+Cabo+Roig" target="_blank">Se strender i nærheten →</a></p></div>
+  <div class="info"><b>Aktiviteter</b><p><a href="https://www.google.com/maps/search/activities+Orihuela+Costa" target="_blank">Opplevelser og aktiviteter →</a></p></div>
+  <div class="info"><b>Dagsturer</b><p><a href="https://www.google.com/maps/search/places+to+visit+near+Orihuela+Costa" target="_blank">Steder å besøke →</a></p></div>
+ </section>
+ <section id="map" class="page"><button class="back" onclick="showPage('home')">← Til forsiden</button><h2>Kart og nærområde</h2><p class="intro">Kartlenker åpnes når du har internett. Selve appens informasjon er tilgjengelig offline.</p>
+  <div class="info"><b>Leiligheten</b><p><a href="https://www.google.com/maps/search/?api=1&query=Calle+Cabo+Prior+6+Orihuela+Costa+Spain" target="_blank">Åpne adresse i Google Maps →</a></p></div>
+  <div class="info"><b>Cabo Roig</b><p><a href="https://www.google.com/maps/search/?api=1&query=Cabo+Roig+Spain" target="_blank">Utforsk Cabo Roig →</a></p></div>
+  <div class="info"><b>La Zenia Boulevard</b><p><a href="https://www.google.com/maps/search/?api=1&query=La+Zenia+Boulevard+Spain" target="_blank">Finn kjøpesenteret →</a></p></div>
+ </section>
+ <section id="departure" class="page"><button class="back" onclick="showPage('home')">← Til forsiden</button><h2>Før du reiser</h2><p class="intro">Kryss av etter hvert. Valgene lagres på denne enheten.</p>
+  <div id="checks"></div>
+  <div class="info"><b>Personlig notat</b><textarea id="note" placeholder="Skriv en huskelapp..."></textarea><button class="btn save" onclick="saveNote()">Lagre notat</button></div>
+ </section>
+ <section id="owner" class="page"><button class="back" onclick="showPage('home')">← Til forsiden</button><h2>Eierområde</h2><p class="intro">Lokale notater og huskelister på denne telefonen. Dette er ikke passordbeskyttet.</p>
+  <div class="info"><b>Eiernotater</b><textarea id="ownerNote" placeholder="Vedlikehold, innkjøp, avtaler..."></textarea><button class="btn save" onclick="saveOwner()">Lagre notat</button></div>
+  <div class="info"><b>Om offline-bruk</b><p>Appens sider og sjekklister lagres lokalt. Bilder fra nettet og eksterne kart er ikke tilgjengelige uten nettilgang med mindre de er lagret separat.</p></div>
+ </section>
+ <footer>Calle Cabo Prior · Orihuela Costa</footer>
+</main>
+<nav>
+ <button class="selected" data-page="home" onclick="showPage('home')"><span>⌂</span>Hjem</button>
+ <button data-page="food" onclick="showPage('food')"><span>♨</span>Mat</button>
+ <button data-page="map" onclick="showPage('map')"><span>⌖</span>Kart</button>
+ <button data-page="departure" onclick="showPage('departure')"><span>✓</span>Avreise</button>
+</nav>
+<script>
+const tasks=['Lukk og lås alle vinduer og dører','Kontroller vann etter eierens instruksjoner','Slå av lys og unødvendige apparater','Tøm kjøleskap for ferskvarer','Ta ut søppel','Kontroller AC og varmtvann etter instruksjon','Lukk garasje og ytterdør','Legg nøkler på avtalt sted'];
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('selected',b.dataset.page===id));window.scrollTo(0,0)}
+function renderChecks(){const root=document.getElementById('checks');root.innerHTML='';tasks.forEach((t,i)=>{let label=document.createElement('label');label.className='info';label.style.display='flex';label.style.gap='12px';label.style.alignItems='center';let cb=document.createElement('input');cb.type='checkbox';cb.style.width='20px';cb.checked=localStorage.getItem('task'+i)==='1';cb.onchange=()=>localStorage.setItem('task'+i,cb.checked?'1':'0');let span=document.createElement('span');span.textContent=t;span.style.fontSize='13px';label.append(cb,span);root.append(label)})}
+function saveNote(){localStorage.setItem('guestNote',document.getElementById('note').value);alert('Notatet er lagret på denne telefonen.')}
+function saveOwner(){localStorage.setItem('ownerNote',document.getElementById('ownerNote').value);alert('Eiernotatet er lagret på denne telefonen.')}
+document.getElementById('note').value=localStorage.getItem('guestNote')||'';document.getElementById('ownerNote').value=localStorage.getItem('ownerNote')||'';renderChecks();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>

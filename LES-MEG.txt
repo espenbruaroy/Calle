@@ -1,0 +1,17 @@
+CALLE CABO PRIOR – iPhone PWA
+
+Dette er en første fungerende prototype.
+
+Slik tas den i bruk:
+1. Last opp hele mappen til en webserver med HTTPS (f.eks. Netlify, GitHub Pages eller eget webhotell).
+2. Åpne den publiserte HTTPS-adressen i Safari på iPhone.
+3. Trykk Del -> Legg til på Hjem-skjermen.
+4. Åpne appen fra Hjem-skjermen. Etter første innlasting lagres appens grunnfiler for offline-bruk.
+
+Viktig:
+- Service worker/offline-funksjon krever HTTPS (localhost fungerer også ved testing).
+- Kart, eksterne nettsider og nettbilder krever internett.
+- Notater og sjekklister lagres lokalt på enheten og synkroniseres ikke mellom telefoner.
+- Eierområdet er ikke passordbeskyttet. Ikke legg inn Wi-Fi-passord eller andre hemmeligheter.
+- Restaurant-/transportinnholdet er foreløpig generelle kartlenker. Legg inn konkrete anbefalinger og egne bilder før publisering.
+- Appen er en webapp, ikke en ferdig App Store-app.
